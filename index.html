@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Aprender Euskera</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { margin: 0; font-family: sans-serif; background: linear-gradient(135deg, #2c3e50, #3498db); color: #fff; }
+    header { text-align: center; padding: 1em; font-size: 1.5em; font-weight: bold; }
+    nav { display: flex; justify-content: center; gap: 1em; margin-bottom: 1em; }
+    nav button { padding: 0.5em 1em; border: none; border-radius: 8px; cursor: pointer; background: #fff; color: #3498db; font-weight: bold; }
+    canvas { display: block; margin: 1em auto; background: #222; border-radius: 12px; }
+    #content { text-align: center; padding: 1em; }
+  </style>
+</head>
+<body>
+  <header>📘 Aprende Euskera</header>
+  <nav>
+    <button onclick="showSection('flashcards')">Tarjetas</button>
+    <button onclick="showSection('quiz')">Cuestionarios</button>
+    <button onclick="showSection('game')">Juego del Ratón</button>
+    <button onclick="showSection('progress')">Progreso</button>
+  </nav>
+  <div id="content">
+    <section id="flashcards" style="display:none;">
+      <h2>Tarjetas</h2>
+      <p>Aquí podrás practicar palabras en Euskera.</p>
+    </section>
+    <section id="quiz" style="display:none;">
+      <h2>Cuestionario</h2>
+      <p>Aquí podrás responder preguntas y recibir retroalimentación.</p>
+    </section>
+    <section id="game" style="display:none;">
+      <h2>Juego del Ratón y Queso</h2>
+      <canvas id="gameCanvas" width="400" height="400"></canvas>
+    </section>
+    <section id="progress" style="display:none;">
+      <h2>Progreso Diario</h2>
+      <p>Aquí se mostrará tu progreso.</p>
+    </section>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>
